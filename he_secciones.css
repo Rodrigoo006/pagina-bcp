@@ -1,0 +1,72 @@
+.sc-calidad {
+  padding: 100px 20px;
+  background-color: aliceblue;
+  width: 100%;
+}
+
+.div-gral-calidad {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  gap: 40px;
+}
+
+.div_caliad-text {
+  width: 50%;
+}
+
+.div_calidad-img {
+  width: 50%;
+}
+
+.div_caliad-text h2 {
+  color: black;
+}
+
+.div_caliad-text p {
+  color: black;
+  line-height: 1.5;
+}
+
+.div_calidad-img img {
+  width: 350px;
+  border-radius: 25px;
+}
+
+.sec_beneficios {
+  padding: 100px 20px;
+  background-color: #214bbe;
+  width: 100%;
+}
+
+.div-gral-beneficios {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  gap: 40px;
+}
+
+.div-gral-txt {
+  width: 50%;
+}
+
+.div-gral-vid {
+  width: 50%;
+}
+
+.div-gral-txt h2 {
+  color: white;
+}
+
+.div-gral-txt p {
+  color: white;
+  line-height: 1.5;
+}
+
+.div-gral-vid iframe {
+  width: 560px;
+  height: 315px;
+  border-radius: 20px;
+}

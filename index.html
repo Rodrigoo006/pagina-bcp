@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="he_secciones.css" />
+    <link rel="stylesheet" href="he_formulario.css" />
+    <link rel="stylesheet" href="pie.css" />
+    <link rel="stylesheet" href="menu_toggle.css" />
+  </head>
+
+  <body>
+    <nav class="top-header">
+      <a href="" class="logo">
+        <img height="50" width="50" src="imagen1/BCP-peru1.png" alt="logo" />
+      </a>
+
+      <!-- BOTÓN HAMBURGUESA -->
+      <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+      <ul class="Menu-Horizontal">
+        <li><a href="">Productos y servicios</a></li>
+
+        <li>
+          <a href="">Canales Digitales</a>
+          <ul class="Menu-Vertical">
+            <li><a href="">App-BN</a></li>
+            <li><a href="">Cuenta DNI</a></li>
+            <li><a href="">Pagalo.pe</a></li>
+            <li><a href="">Banca Empresarial</a></li>
+          </ul>
+        </li>
+
+        <li><a href="">BN Beneficios</a></li>
+        <li><a href="">Banca por Internet</a></li>
+      </ul>
+    </nav>
+
+    <section class="sc-calidad">
+      <div class="div-gral-calidad">
+        <div class="div_caliad-text">
+          <h2>Materias primas naturales y controladas</h2>
+
+          <p>
+            Sabemos que la calidad de un helado comienza en el correcto origen
+            de su materia prima. Por eso, elegimos trabajar con los mejores
+            productores, seleccionando los especialistas en cada ingrediente,
+            siempre de origen natural.
+          </p>
+
+          <p>
+            Además, aplicamos exhaustivos análisis sobre cada materia prima
+            asegurando su inocuidad y el estándar de excelencia que buscamos.
+            Solo si el ingrediente aprueba los controles de laboratorio puede
+            ingresar al proceso productivo.
+          </p>
+        </div>
+
+        <div class="div_calidad-img">
+          <img src="imagen1/IMAGEN-PORTADA.jpg" alt="Materias primas" />
+        </div>
+      </div>
+    </section>
+
+    <section class="sec_beneficios">
+      <div class="div-gral-beneficios">
+        <div class="div-gral-txt">
+          <h2>100% leche fluida: la base de un helado de calidad</h2>
+
+          <p>
+            La leche es el ingrediente principal del helado. Por esto, desde
+            Grido sólo utilizamos la mejor leche fluida, proveniente de la
+            cuenca lechera nacional: Córdoba. Trabajamos junto a los tambos
+            seleccionados para brindarles a las vacas el mejor trato y
+            alimentación.
+          </p>
+
+          <p>
+            De ello depende que la leche tenga el nivel de proteínas y tenor
+            graso que asegure su óptima calidad. Toda la leche que ingresa a la
+            planta es concentrada a través de procesos 100% automatizados. Somos
+            la única fábrica de helados de Argentina que aplica este proceso,
+            para evitar el uso de leche en polvo.
+          </p>
+        </div>
+
+        <div class="div-gral-vid">
+          <iframe
+            src="https://www.youtube.com/embed/JPO5XISIIf8"
+            title="YouTube video player"
+            allowfullscreen
+          >
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion-formulario">
+      <div class="div-geral-formulario">
+        <h2>CONTACTANOS</h2>
+        <p>Porfavor Ingrese sus datos aqui</p>
+
+        <form class="formulario">
+          <div class="campo">
+            <label for="nombres">Nombres Completos:</label>
+            <input
+              type="text"
+              id="nombres"
+              name="nombres"
+              placeholder="Ingrese sus nombres completos"
+            />
+          </div>
+
+          <div class="campo">
+            <label for="Ciudad">Ciudad:</label>
+            <select id="Ciudad" name="Ciudad">
+              <option value="">Seleccione una ciudad</option>
+              <option value="Lima">Lima</option>
+              <option value="Trujillo">Trujillo</option>
+              <option value="Cuzco">Cuzvo</option>
+              <option value="Ica">Ica</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label>Intereses</label>
+            <ul class="lista-checkbox">
+              <li>
+                <label>
+                  <input type="checkbox" name="Intereses" value="Intereses" />
+                  Creditos
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" name="Prestamos" value="Prestamos" />
+                  Prestamos
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" name="Donaciones" value="Donaciones" />
+                  Donaciones
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" name="Efectivo" value="Efectivo" />
+                  Efectivo
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <div class="campo">
+            <label>Sexo</label>
+            <ul class="lista-radio">
+              <li>
+                <label>
+                  <input type="radio" name="sexo" value="M" />
+                  Masculino
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="radio" name="sexo" value="F" />
+                  Femenino
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="radio" name="sexo" value="ND" />
+                  Prefiero No Decirlo
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <div class="campo">
+            <button type="submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="footer">
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-brand">
+            <img src="imagen1/BCP-peru1.png" alt="Logo" class="footer-logo" />
+            <p>BCP</p>
+            <small>© 2025 Todos los derechos reservados</small>
+          </div>
+
+          <div class="footer-links">
+            <h4 style="font-family: Georgia, 'Times New Roman', serif">
+              Legal
+            </h4>
+            <a href="/DOCUMENTOS/Ley Nº 29733.pdf (1).pdf" target="_blank"
+              >Política de Privacidad</a
+            >
+            <a href="/DOCUMENTOS/Ley Nº 29733.pdf (1).pdf" target="_blank"
+              >Términos y Condiciones</a
+            >
+            <a href="/DOCUMENTOS/Ley Nº 29733.pdf (1).pdf" target="_blank"
+              >Protección de Datos</a
+            >
+          </div>
+
+          <div class="footer-social">
+            <h4 style="font-family: Georgia, 'Times New Roman', serif">
+              Síguenos
+            </h4>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
+                alt="Facebook"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
+                alt="Instagram"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
+                alt="LinkedIn"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
+                alt="Twitter"
+                class="social-icon"
+            /></a>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <script src="menu_toggle.js"></script>
+  </body>
+</html>
